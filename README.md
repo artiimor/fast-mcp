@@ -1,5 +1,5 @@
 # Fast MCP 🚀
-
+🔧 This fork adds output_schema support for tool responses — see [PR #180](https://github.com/yjacquin/fast-mcp/pull/180), currently pending review upstream.
 <div align="center">
   <h3>Connect AI models to your Ruby applications with ease</h3>
   <p>No complex protocols, no integration headaches, no compatibility issues – just beautiful, expressive Ruby code.</p>
